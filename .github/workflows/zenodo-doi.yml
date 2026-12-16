@@ -1,0 +1,19 @@
+# After each release: waits for the Zenodo DOI and adds it to README.md and
+# CITATION.cff. Does nothing if the DOI is already there.
+# To use it in another tool repository, copy this file unchanged.
+name: Add Zenodo DOI
+
+on:
+  release:
+    types: [published]
+  push:
+    branches: [main]
+    paths: [.github/workflows/zenodo-doi.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  doi:
+    uses: arnabdaschem/website/.github/workflows/tool-doi.yml@main
