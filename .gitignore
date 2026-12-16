@@ -1,0 +1,18 @@
+# Output written by geom.pl when you run it here
+geom_*.txt
+!examples/geom_*.txt
+
+# Gaussian files you may test with
+*.log
+*.out
+*.chk
+*.fchk
+!examples/*.log
+
+# Editor and OS clutter
+*~
+*.swp
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

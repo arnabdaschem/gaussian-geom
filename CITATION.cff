@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it as below."
+type: software
+title: "geom: pull one geometry (first, last, n-th, lowest or highest energy) out of a Gaussian log file"
+abstract: >-
+  A Perl script that extracts a single geometry from a Gaussian output
+  (.log) file: the first, last or n-th converged point of a scan or
+  optimization, or the lowest- or highest-energy one, and writes it as a
+  coordinate block ready to paste into a new Gaussian input.
+authors:
+  - family-names: Das
+    given-names: Arnab
+    orcid: "https://orcid.org/0000-0002-8722-9056"
+    affiliation: "Department of Chemistry, University of Massachusetts Amherst"
+version: 1.0.0
+date-released: 2026-12-16
+license: MIT
+repository-code: "https://github.com/arnabdaschem/gaussian-geom"
+url: "https://arnabdas.net/code/"
+keywords:
+  - Gaussian
+  - Gaussian 09
+  - Gaussian 16
+  - computational chemistry
+  - DFT
+  - geometry optimization
+  - potential energy scan
+  - Perl

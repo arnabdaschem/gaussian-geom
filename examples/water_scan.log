@@ -1,0 +1,81 @@
+ Shortened example for geom.pl: a 3-point relaxed scan of water.
+ Only the lines geom.pl reads are kept (a real Gaussian .log has much more).
+
+ #p opt=modredundant b3lyp/6-31g(d)
+
+                          Input orientation:                          
+ ---------------------------------------------------------------------
+ Center     Atomic      Atomic             Coordinates (Angstroms)
+ Number     Number       Type             X           Y           Z
+ ---------------------------------------------------------------------
+      1          8           0        0.000000    0.000000    0.117300
+      2          1           0        0.000000    0.757200   -0.469200
+      3          1           0        0.000000   -0.757200   -0.469200
+ ---------------------------------------------------------------------
+ SCF Done:  E(RB3LYP) =  -76.408412340     A.U. after    9 cycles
+
+                          Input orientation:                          
+ ---------------------------------------------------------------------
+ Center     Atomic      Atomic             Coordinates (Angstroms)
+ Number     Number       Type             X           Y           Z
+ ---------------------------------------------------------------------
+      1          8           0        0.000000    0.000000    0.117300
+      2          1           0        0.000000    0.760000   -0.470000
+      3          1           0        0.000000   -0.760000   -0.470000
+ ---------------------------------------------------------------------
+ SCF Done:  E(RB3LYP) =  -76.408521100     A.U. after    9 cycles
+
+    Optimization completed.
+       -- Stationary point found.
+
+                          Input orientation:                          
+ ---------------------------------------------------------------------
+ Center     Atomic      Atomic             Coordinates (Angstroms)
+ Number     Number       Type             X           Y           Z
+ ---------------------------------------------------------------------
+      1          8           0        0.000000    0.000000    0.117300
+      2          1           0        0.000000    0.790000   -0.440000
+      3          1           0        0.000000   -0.790000   -0.440000
+ ---------------------------------------------------------------------
+ SCF Done:  E(RB3LYP) =  -76.407123450     A.U. after    9 cycles
+
+                          Input orientation:                          
+ ---------------------------------------------------------------------
+ Center     Atomic      Atomic             Coordinates (Angstroms)
+ Number     Number       Type             X           Y           Z
+ ---------------------------------------------------------------------
+      1          8           0        0.000000    0.000000    0.117300
+      2          1           0        0.000000    0.795000   -0.438000
+      3          1           0        0.000000   -0.795000   -0.438000
+ ---------------------------------------------------------------------
+ SCF Done:  E(RB3LYP) =  -76.407255610     A.U. after    9 cycles
+
+    Optimization completed.
+       -- Stationary point found.
+
+                          Input orientation:                          
+ ---------------------------------------------------------------------
+ Center     Atomic      Atomic             Coordinates (Angstroms)
+ Number     Number       Type             X           Y           Z
+ ---------------------------------------------------------------------
+      1          8           0        0.000000    0.000000    0.117300
+      2          1           0        0.000000    0.820000   -0.410000
+      3          1           0        0.000000   -0.820000   -0.410000
+ ---------------------------------------------------------------------
+ SCF Done:  E(RB3LYP) =  -76.404219870     A.U. after    9 cycles
+
+                          Input orientation:                          
+ ---------------------------------------------------------------------
+ Center     Atomic      Atomic             Coordinates (Angstroms)
+ Number     Number       Type             X           Y           Z
+ ---------------------------------------------------------------------
+      1          8           0        0.000000    0.000000    0.117300
+      2          1           0        0.000000    0.826000   -0.406000
+      3          1           0        0.000000   -0.826000   -0.406000
+ ---------------------------------------------------------------------
+ SCF Done:  E(RB3LYP) =  -76.404308720     A.U. after    9 cycles
+
+    Optimization completed.
+       -- Stationary point found.
+
+ Normal termination of Gaussian 16.
