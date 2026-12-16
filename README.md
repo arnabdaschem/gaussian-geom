@@ -1,5 +1,7 @@
 # geom: pull one geometry out of a Gaussian log file
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25267801.svg)](https://doi.org/10.5281/zenodo.25267801)
+
 You ran a relaxed scan or an optimization in Gaussian and now want one
 structure from it: the last one, the first one, the 7th scan point, or the
 lowest- or highest-energy point. **geom.pl** finds it in the `.log` file,
@@ -149,7 +151,9 @@ If geom.pl helps your research, please consider citing it. Thank you! Click
 **"Cite this repository"** on the right side of the GitHub page for a
 ready-made reference, or use:
 
-> Das, A. (2026). *geom: pull one geometry (first, last, n-th, lowest or highest energy) out of a Gaussian log file* (Version 1.0.0) [Computer software]. https://github.com/arnabdaschem/gaussian-geom
+> Das, A. (2026). *geom: pull one geometry (first, last, n-th, lowest or highest energy) out of a Gaussian log file* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25267801
+
+This DOI always points to the newest version.
 
 ## Related tools
 
