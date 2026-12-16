@@ -6,10 +6,7 @@ name: Add Zenodo DOI
 on:
   release:
     types: [published]
-  push:
-    branches: [main]
-    paths: [.github/workflows/zenodo-doi.yml]
-  workflow_dispatch:
+  workflow_dispatch:   # the "Run workflow" button
 
 permissions:
   contents: write
